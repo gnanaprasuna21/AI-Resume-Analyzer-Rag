@@ -1,0 +1,35 @@
+Role Title: Backend Developer
+Role ID: backend_developer
+
+Job Description:
+A Backend Developer architects and implements server-side logic, REST APIs, data validation, databases, security controls, automated tests, and deployment workflows that power web and AI applications.
+
+Required Skills:
+Python, REST API, SQL, Git, Docker, Unit Testing, PostgreSQL
+
+Preferred Skills:
+FastAPI, Django, Flask, Node.js, Redis, MongoDB, CI/CD, Linux, AWS, Pydantic
+
+Responsibilities:
+- Design clean, versioned REST API endpoints with clear HTTP status codes and request validation.
+- Model relational schemas, write efficient SQL queries, and manage database migrations.
+- Implement authentication, authorization, CORS restrictions, rate limits, and safe error handling.
+- Write unit and integration tests for routes, business logic, and failure paths.
+- Containerize, deploy, and monitor backend services reliably.
+
+Tools and Technologies:
+Python, FastAPI, Django, Flask, Pydantic, Uvicorn, PostgreSQL, MySQL, Redis, MongoDB, Docker, Git, GitHub Actions, Linux, AWS/GCP/Render, Pytest.
+
+Education Background:
+Bachelor's degrees in Computer Science, Software Engineering, Information Technology, BCA, MCA, or equivalent hands-on backend project experience.
+
+Learning Roadmap:
+- Beginner: Python or Node.js basics, HTTP methods and status codes, JSON, Git, SQL fundamentals.
+- Intermediate: FastAPI or Django REST architecture (routes, services, schemas), PostgreSQL modeling, Pytest testing, CORS, file upload validation, environment configuration.
+- Advanced: Authentication (JWT/OAuth2), caching with Redis, background queues, observability/logging, Docker, CI/CD, cloud deployment, performance tuning.
+
+Career Progression:
+Junior Backend Developer -> Backend Developer -> Senior Backend Developer -> Staff Engineer, Solutions Architect, or Platform/Infrastructure Lead.
+
+Interview Preparation Topics:
+REST API design and idempotency, SQL indexing and transactions, CORS and basic web security, file upload validation, error handling without leaking stack traces, caching strategies, and testing with mocks.

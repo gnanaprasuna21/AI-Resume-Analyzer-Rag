@@ -1,0 +1,35 @@
+Role Title: Python Developer
+Role ID: python_developer
+
+Job Description:
+A Python Developer designs, writes, tests, debugs, and maintains software applications, backend APIs, automation scripts, and data-processing utilities using Python and modern engineering practices.
+
+Required Skills:
+Python, Git, SQL, REST API, Unit Testing, Problem Solving
+
+Preferred Skills:
+FastAPI, Django, Flask, Docker, Linux, Pytest, PostgreSQL, CI/CD
+
+Responsibilities:
+- Write clean, readable, maintainable Python code following PEP 8 and type-hinting practices.
+- Build and maintain web APIs, background tasks, and automation workflows.
+- Integrate with relational and NoSQL databases using safe parameterized queries or ORMs.
+- Write automated unit and integration tests using Pytest.
+- Review pull requests, debug production issues, and document technical decisions.
+
+Tools and Technologies:
+Python 3.10+, FastAPI, Django, Flask, Pydantic, SQLAlchemy, PostgreSQL, MySQL, SQLite, Redis, Pytest, Git, GitHub, Docker, Linux, VS Code.
+
+Education Background:
+Common paths include degrees in Computer Science, Software Engineering, Information Technology, BCA, MCA, B.Tech, or equivalent self-taught/portfolio experience with deployed code and clean repositories.
+
+Learning Roadmap:
+- Beginner: Core Python syntax, data structures, functions, modules, file I/O, exception handling, Git basics.
+- Intermediate: Object-oriented programming (OOP), virtual environments, type hints, decorators, generators, SQL, building REST APIs with FastAPI or Flask, testing with Pytest.
+- Advanced: Async programming (asyncio), caching, database indexing, Docker, CI/CD workflows, security best practices, logging, performance profiling, cloud deployment.
+
+Career Progression:
+Junior Python Developer -> Python Developer -> Senior Python Developer -> Backend Tech Lead, Software Architect, or transition into Data Engineering or AI Engineering.
+
+Interview Preparation Topics:
+Lists vs tuples vs sets vs dicts, mutability, decorators, generators, GIL basics, OOP design, REST API status codes, SQL queries, exception handling, and writing clean testable functions.

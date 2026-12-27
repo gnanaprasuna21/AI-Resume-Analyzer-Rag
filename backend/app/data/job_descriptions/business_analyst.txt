@@ -1,0 +1,35 @@
+Role Title: Business Analyst
+Role ID: business_analyst
+
+Job Description:
+A Business Analyst bridges business stakeholders and technical teams by gathering requirements, analyzing operational processes and metrics, documenting workflows, and recommending practical improvements backed by data.
+
+Required Skills:
+Requirements Gathering, Excel, SQL, Data Analysis, Communication, Documentation, Stakeholder Management, Problem Solving
+
+Preferred Skills:
+Power BI, Tableau, Process Modeling, Agile, Scrum, Jira, User Stories, Presentation, Basic Statistics
+
+Responsibilities:
+- Elicit, clarify, and document functional and non-functional business requirements.
+- Analyze business processes, KPIs, and performance bottlenecks using spreadsheets and SQL.
+- Translate stakeholder goals into clear user stories, acceptance criteria, and process diagrams.
+- Collaborate with developers, designers, and QA teams during sprint planning and acceptance testing.
+- Present trade-offs, risks, and recommendations clearly to leadership and product teams.
+
+Tools and Technologies:
+Microsoft Excel, SQL (PostgreSQL, MySQL), Power BI, Tableau, Jira, Confluence, Miro, Lucidchart, Google Workspace, Notion, basic Python (optional).
+
+Education Background:
+Common backgrounds include Bachelor's degrees in Business Administration, Economics, Management, Finance, Information Systems, Computer Science, Commerce, or Analytics. Domain understanding and communication clarity are central strengths.
+
+Learning Roadmap:
+- Beginner: Excel (formulas, pivot tables, charts), business communication, requirement elicitation, writing clear user stories and acceptance criteria.
+- Intermediate: SQL fundamentals, dashboarding with Power BI or Tableau, process mapping (flowcharts/BPMN), Agile/Scrum workflows, Jira and Confluence.
+- Advanced: Root-cause analysis, financial/KPI modeling, change management, stakeholder negotiation, basic statistical analysis, and partnering with data/AI teams on requirements.
+
+Career Progression:
+Junior Business Analyst -> Business Analyst -> Senior Business Analyst -> Product Owner, Product Manager, Analytics Manager, or Business Systems Consultant.
+
+Interview Preparation Topics:
+Gathering ambiguous requirements, prioritizing competing stakeholder requests, writing effective user stories, SQL basics for business reporting, explaining a KPI drop, process improvement case studies, and handling scope creep.

@@ -1,0 +1,39 @@
+Title: Practical Career Skills Learning Roadmap and Comparison Guide
+
+How to Choose a Target Role:
+- Choose Data Analyst if you enjoy SQL, spreadsheets, dashboards, KPIs, and communicating insights to business teams.
+- Choose Business Analyst if you enjoy translating stakeholder needs into requirements, user stories, process improvements, and operational reporting.
+- Choose Data Scientist if you enjoy statistics, experimentation, feature engineering, and predictive machine learning models.
+- Choose Machine Learning Engineer if you enjoy deploying, scaling, testing, and monitoring ML models in production.
+- Choose Python Developer or Backend Developer if you enjoy building clean software, REST APIs, databases, and reliable server-side systems.
+- Choose AI Engineer or Generative AI Developer if you enjoy building full-stack applications with LLMs, embeddings, RAG, ChromaDB, and prompt engineering.
+
+Suggested Learning Order for Beginners Targeting AI & Data Careers:
+Stage 1 - Core Foundations (Beginner):
+1. Python programming (variables, collections, functions, OOP, virtual environments, type hints).
+2. Git and GitHub version control (commits, branches, pull requests, .gitignore, clean READMEs).
+3. SQL fundamentals (SELECT, WHERE, JOIN, GROUP BY, aggregations).
+4. Basic statistics and probability (mean, median, variance, distributions, correlation).
+
+Stage 2 - Role-Specific Core (Intermediate):
+- For Analytics (Data Analyst / Business Analyst): Excel pivot tables, Pandas, Data Cleaning, Power BI or Tableau, KPI storytelling, requirements gathering.
+- For Backend & Software (Python Developer / Backend Developer): FastAPI or Django, Pydantic schemas, REST APIs, PostgreSQL, Pytest automated testing, CORS and security basics.
+- For Data Science & ML: Pandas, NumPy, Matplotlib/Seaborn, Scikit-learn, cross-validation, feature engineering, evaluation metrics, PyTorch basics.
+- For AI / Generative AI: Embeddings, Sentence Transformers (all-MiniLM-L6-v2), document chunking with overlap, ChromaDB vector database, semantic retrieval, prompt engineering, official LLM SDKs (google-genai).
+
+Stage 3 - Portfolio & Production Readiness (Advanced):
+1. Containerize applications with Docker and configure environment variables safely.
+2. Add comprehensive automated tests (mocking external LLM APIs in unit tests).
+3. Deploy frontend (e.g., Vercel) and backend (e.g., Render) with proper CORS and persistent vector storage.
+4. Build honest evaluation checks and explain trade-offs, architecture, and limitations clearly.
+
+Portfolio Project Ideas:
+- Data Analyst: End-to-end sales or churn dashboard using SQL + Power BI/Tableau with documented business recommendations.
+- Business Analyst: Requirement specification, process flowchart, KPI tracker, and stakeholder presentation for an operations workflow.
+- Python / Backend Developer: Authenticated REST API using FastAPI, PostgreSQL, Pytest, and Docker.
+- Data Scientist: Predictive modeling project with EDA, baseline comparison, cross-validation, feature importance, and error analysis.
+- Machine Learning Engineer: Trained model served via FastAPI + Docker with CI checks and drift monitoring notes.
+- AI Engineer / Generative AI Developer: RAG-based Resume Analyzer and Career Recommendation System using PyMuPDF, Sentence Transformers, ChromaDB, FastAPI, React, and Gemini API.
+
+Important Career Note:
+No single skill list or skill coverage percentage guarantees hiring. Employers weigh project quality, problem-solving ability, communication, domain fit, and team needs alongside technical skills.

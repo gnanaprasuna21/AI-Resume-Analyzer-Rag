@@ -1,0 +1,35 @@
+Role Title: Data Scientist
+Role ID: data_scientist
+
+Job Description:
+A Data Scientist applies statistics, exploratory data analysis, experimentation, and machine learning to uncover patterns and build predictive models that solve complex business problems. Compared to a Data Analyst, a Data Scientist spends more time on statistical modeling, predictive algorithms, feature engineering, and experimental validation.
+
+Required Skills:
+Python, SQL, Pandas, NumPy, Statistics, Machine Learning, Scikit-learn, Data Visualization
+
+Preferred Skills:
+Feature Engineering, Probability, A/B Testing, Model Evaluation, Deep Learning, Jupyter, Matplotlib, Seaborn
+
+Responsibilities:
+- Frame open-ended business problems as measurable statistical or machine learning tasks.
+- Perform exploratory data analysis (EDA) and engineer informative features.
+- Train, tune, and validate regression, classification, clustering, and time-series models.
+- Design and analyze controlled experiments (A/B tests) and communicate uncertainty honestly.
+- Collaborate with engineers to integrate validated models into analytical workflows or products.
+
+Tools and Technologies:
+Python, SQL, Pandas, NumPy, Scikit-learn, SciPy, Statsmodels, Matplotlib, Seaborn, Jupyter Notebook, Git, PostgreSQL, XGBoost, LightGBM, PyTorch or TensorFlow.
+
+Education Background:
+Typically Bachelor's or Master's degrees in Data Science, Statistics, Mathematics, Computer Science, Physics, Economics, or Engineering. Strong foundations in linear algebra, probability, and programming help candidates stand out.
+
+Learning Roadmap:
+- Beginner: Python, SQL, Pandas, NumPy, data visualization, descriptive and inferential statistics.
+- Intermediate: Probability distributions, hypothesis testing, supervised and unsupervised learning with Scikit-learn, cross-validation, feature engineering, model evaluation metrics (RMSE, ROC-AUC, F1).
+- Advanced: Gradient boosting, time-series forecasting, causal inference basics, deep learning fundamentals, experiment design, communicating trade-offs to stakeholders.
+
+Career Progression:
+Associate Data Scientist -> Data Scientist -> Senior Data Scientist -> Lead/Staff Data Scientist, Head of Data Science, or specialize into Machine Learning Engineer.
+
+Interview Preparation Topics:
+Bias-variance tradeoff, overfitting and regularization, precision vs recall vs F1, class imbalance handling, p-values and confidence intervals, SQL analytical queries, and end-to-end modeling case studies.

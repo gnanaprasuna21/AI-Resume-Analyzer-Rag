@@ -1,0 +1,35 @@
+Role Title: AI Engineer
+Role ID: ai_engineer
+
+Job Description:
+An AI Engineer builds end-to-end intelligent software applications by integrating machine learning, natural language processing (NLP), large language models (LLMs), retrieval-augmented generation (RAG), APIs, and robust software engineering practices.
+
+Required Skills:
+Python, Machine Learning, NLP, LLM, REST API, Git, Prompt Engineering
+
+Preferred Skills:
+FastAPI, RAG, Embeddings, Vector Database, PyTorch, Transformers, Hugging Face, Docker, Gemini API
+
+Responsibilities:
+- Design and ship AI-powered features such as semantic search, document analyzers, and grounded assistants.
+- Combine LLM APIs (such as Google Gemini) with structured outputs, validation, and retrieval pipelines.
+- Evaluate AI output quality, grounding, latency, cost, and failure modes.
+- Protect user privacy, prevent prompt injection risks, and avoid exposing API keys.
+- Integrate AI backends cleanly with web frontends and production services.
+
+Tools and Technologies:
+Python, FastAPI, Pydantic, Google Gemini API (google-genai), Sentence Transformers, Hugging Face Transformers, PyTorch, ChromaDB, Qdrant, Docker, Git, React, Pytest.
+
+Education Background:
+Common backgrounds include Bachelor's or Master's degrees in Computer Science, Artificial Intelligence, Machine Learning, Data Science, or Software Engineering, supported by working AI portfolio projects.
+
+Learning Roadmap:
+- Beginner: Python, Git, REST APIs, FastAPI basics, SQL, core ML concepts (train/test split, evaluation metrics).
+- Intermediate: NLP fundamentals, embeddings, semantic similarity, vector databases (ChromaDB), prompt engineering, structured JSON outputs with Pydantic, integrating LLM SDKs.
+- Advanced: Hybrid retrieval, reranking, RAG evaluation, guardrails and prompt-injection defense, latency/token cost optimization, Docker deployment, monitoring AI applications.
+
+Career Progression:
+Junior AI Engineer -> AI Engineer -> Senior AI Engineer -> Lead/Principal AI Engineer or AI Architect.
+
+Interview Preparation Topics:
+How embeddings and cosine similarity work, designing a RAG pipeline, reducing hallucinations with grounding and citations, chunking size and overlap trade-offs, structured outputs, error handling for external LLM APIs, and privacy/security considerations.

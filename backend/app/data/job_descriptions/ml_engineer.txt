@@ -1,0 +1,35 @@
+Role Title: Machine Learning Engineer
+Role ID: ml_engineer
+
+Job Description:
+A Machine Learning Engineer designs, builds, deploys, and monitors reliable machine learning systems in production. The role bridges data science modeling with software engineering, APIs, containerization, automated testing, and MLOps pipelines.
+
+Required Skills:
+Python, Machine Learning, Scikit-learn, Deep Learning, Git, Docker, SQL, Model Evaluation
+
+Preferred Skills:
+PyTorch, TensorFlow, MLOps, FastAPI, CI/CD, AWS, GCP, Azure, Feature Engineering, Linux
+
+Responsibilities:
+- Convert research notebooks and prototype models into clean, modular, tested Python code.
+- Build automated data preprocessing, feature generation, training, and evaluation pipelines.
+- Package and serve ML models behind low-latency REST APIs or batch inference jobs.
+- Containerize services with Docker and automate testing and deployment using CI/CD.
+- Monitor model latency, throughput, data drift, and prediction quality over time.
+
+Tools and Technologies:
+Python, PyTorch, TensorFlow, Scikit-learn, FastAPI, Docker, Kubernetes, Git, GitHub Actions, SQL, Linux, MLflow, Weights & Biases, AWS/GCP/Azure, Pytest.
+
+Education Background:
+Common backgrounds include Bachelor's or Master's degrees in Computer Science, Artificial Intelligence, Machine Learning, Software Engineering, or Data Science. Demonstrated production-style software engineering projects are important.
+
+Learning Roadmap:
+- Beginner: Strong Python fundamentals, Git, SQL, linear algebra basics, supervised ML with Scikit-learn.
+- Intermediate: Deep learning with PyTorch or TensorFlow, model evaluation and error analysis, packaging models with FastAPI, writing Pytest unit tests, Docker basics.
+- Advanced: CI/CD pipelines, cloud deployment, experiment tracking (MLflow), model optimization/quantization, monitoring for drift and performance regressions, Kubernetes fundamentals.
+
+Career Progression:
+Junior ML Engineer -> Machine Learning Engineer -> Senior ML Engineer -> Staff ML Engineer, MLOps Architect, or AI Systems Lead.
+
+Interview Preparation Topics:
+ML system design, train/validation/test leakage prevention, batch vs real-time inference, Docker containerization, API latency and scaling, monitoring data drift, and debugging underperforming models.

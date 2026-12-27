@@ -1,0 +1,35 @@
+Role Title: Data Analyst
+Role ID: data_analyst
+
+Job Description:
+A Data Analyst collects, cleans, transforms, and interprets structured data to help teams answer business questions and make evidence-based decisions. The role focuses on descriptive and diagnostic analytics, reporting, dashboards, and clear stakeholder communication.
+
+Required Skills:
+SQL, Excel, Python, Pandas, Data Visualization, Statistics, Data Cleaning
+
+Preferred Skills:
+Power BI, Tableau, NumPy, A/B Testing, Communication, Presentation, ETL
+
+Responsibilities:
+- Extract and join data from relational databases using SQL queries.
+- Clean messy datasets, handle missing values, and validate data quality.
+- Build recurring KPI dashboards and executive reports.
+- Identify trends, anomalies, and business opportunities through exploratory analysis.
+- Present findings clearly to non-technical stakeholders with actionable recommendations.
+
+Tools and Technologies:
+PostgreSQL, MySQL, Microsoft Excel, Google Sheets, Power BI, Tableau, Python (Pandas, NumPy, Matplotlib, Seaborn), Jupyter Notebook, Git.
+
+Education Background:
+Common backgrounds include Bachelor's degrees in Data Science, Computer Science, Statistics, Mathematics, Economics, Business Analytics, BCA, or B.Tech. Practical portfolio projects and SQL proficiency are strongly valued across entry-level roles.
+
+Learning Roadmap:
+- Beginner: Spreadsheets (pivot tables, lookups), SQL fundamentals (SELECT, WHERE, GROUP BY, JOIN), descriptive statistics.
+- Intermediate: Advanced SQL (window functions, CTEs), Python with Pandas and Matplotlib, Power BI or Tableau dashboard design, data cleaning workflows.
+- Advanced: A/B testing, cohort and funnel analysis, basic ETL automation, data storytelling and business metric framing.
+
+Career Progression:
+Junior Data Analyst -> Data Analyst -> Senior Data Analyst -> Analytics Manager or transition into Business Intelligence Engineer, Analytics Engineer, or Data Scientist.
+
+Interview Preparation Topics:
+SQL joins and window functions, handling missing/duplicate data, choosing the right chart type, explaining KPI drops, basic probability and A/B test interpretation, and walking through a portfolio dashboard project.

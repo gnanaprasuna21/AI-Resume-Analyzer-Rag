@@ -1,0 +1,35 @@
+Role Title: Generative AI Developer
+Role ID: generative_ai_developer
+
+Job Description:
+A Generative AI Developer specializes in designing and building applications powered by large language models (LLMs), multimodal models, embeddings, prompt engineering, and Retrieval-Augmented Generation (RAG) workflows.
+
+Required Skills:
+Python, Generative AI, LLM, RAG, Prompt Engineering, Embeddings, Vector Database, REST API
+
+Preferred Skills:
+ChromaDB, Gemini API, OpenAI API, LangChain, FastAPI, Hugging Face, Transformers, Git, Docker
+
+Responsibilities:
+- Build grounded RAG pipelines covering document loading, chunking, embedding, indexing, retrieval, and citation.
+- Design reliable prompts, system instructions, and Pydantic-validated structured outputs.
+- Handle missing context gracefully so applications abstain instead of fabricating facts.
+- Optimize retrieval precision, chunk overlap, token usage, and API error recovery.
+- Defend applications against prompt injection, data leakage, and secret exposure.
+
+Tools and Technologies:
+Python, Google Gemini API (google-genai), Sentence Transformers (all-MiniLM-L6-v2), ChromaDB, Qdrant, FastAPI, Pydantic, Hugging Face Transformers, LangChain, Docker, Git, React.
+
+Education Background:
+Common paths include Computer Science, AI/ML, Data Science, Software Engineering, or strong self-built GenAI portfolio projects demonstrating retrieval quality and safe API architecture.
+
+Learning Roadmap:
+- Beginner: Python, REST APIs, FastAPI, calling official LLM SDKs safely with backend environment variables.
+- Intermediate: Text chunking strategies, Sentence Transformers embeddings, ChromaDB persistence, semantic retrieval, prompt engineering, source citations, automated mocking in tests.
+- Advanced: Hybrid search (BM25 + vector), cross-encoder reranking, RAG evaluation frameworks, tool calling, structured outputs, caching, latency/cost monitoring, production vector databases.
+
+Career Progression:
+Junior Generative AI Developer -> Generative AI Developer -> Senior AI/GenAI Engineer -> LLM Platform Lead or AI Solutions Architect.
+
+Interview Preparation Topics:
+Why RAG reduces hallucinations, choosing chunk size and overlap, preventing duplicate records on re-indexing, persistent vs ephemeral vector storage, treating retrieved chunks as untrusted data, and evaluating retrieval recall and answer faithfulness.
